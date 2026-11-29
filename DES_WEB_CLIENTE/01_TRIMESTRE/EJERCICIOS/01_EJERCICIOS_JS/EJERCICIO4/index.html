@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EJERCICIO 4 | 01_EJERCICIOS JS</title>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            /* Centra en horizontal */
+            align-items: center;
+            /* Centra en vertical */
+        }
+    </style>
+
+    <script>
+        // Los prompt sacan CADENAS DE TEXTO (Strings), si metemos numeros primero habria que convertirlos en numeros con el parseInt
+        let num1 = parseInt(prompt("Dime el primer valor numerico"));
+        let num2 = parseInt(prompt("Dime el SEGUNDO valor numerico"));
+
+        let suma = num1 + num2;
+
+        let resta = 0;
+        if (num1 > num2) {
+            resta = num1 - num2;
+        } else {
+            resta = num2 - num1;
+        }
+
+        let multi = num1 * num2;
+        let div = num1 / num2;
+        let resto = num1 % num2;
+
+        alert("Tus numeros son: " + num1 + " y " + num2 + "\n"
+            + "La suma de tus numeros es: " + suma + "\n"
+            + "La resta de tus numeros es: " + resta + "\n"
+            + "La multiplicacion de tus numeros es: " + multi + "\n"
+            + "La división de tus numeros es: " + div + "\n"
+            + "El resto de tus numeros es: " + resto + "\n"
+        );
+    </script>
+</head>
+
+<body>
+    <!-- NO HAY HTML EN ESTE EJERCICIO -->
+</body>
+
+</html>
