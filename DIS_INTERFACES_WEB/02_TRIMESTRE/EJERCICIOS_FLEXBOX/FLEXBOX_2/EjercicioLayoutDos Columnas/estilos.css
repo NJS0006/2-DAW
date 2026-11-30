@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    justify-content: center;
+}
+
+.columna-izquierda{
+    flex: 2;
+    background-color: #0e7c74;
+    color: whitesmoke;
+    padding: 20px;
+}
+
+.columna-derecha{
+    flex: 1;
+    display:flex;
+    flex-direction: column;
+}
+
+.fila {
+    flex: 1;
+    border: 2px solid lightgrey;
+    padding: 15px;
+    text-align: center;
+}

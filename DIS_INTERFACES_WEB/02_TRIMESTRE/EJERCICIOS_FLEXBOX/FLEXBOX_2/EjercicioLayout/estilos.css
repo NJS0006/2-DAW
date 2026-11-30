@@ -1,0 +1,87 @@
+/* Reseteo básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #0B1215; /* Midnight Abyss */
+    color: #f1f1f1;
+}
+
+/* Cabecera */
+header {
+    background-color: #161616; /* Obsidian Grey */
+    padding: 45px 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ffffff;
+}
+
+/* Barra de navegación */
+nav {
+    background-color: #0b0b0b; /* Void Eclipse */
+    display: flex;
+    flex-direction: row;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: #161616;
+}
+
+/* Contenedor principal (Aside + Section) */
+main {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+aside {
+    width: 30%;
+    background-color: #0f171f; /* Shadow Dept */
+    padding: 30px 25px;
+}
+
+section {
+    width: 70%;
+    background-color: #011122; /* Deep Sky */
+    padding: 30px 25px;
+}
+
+aside h2, section h2 {
+    margin-bottom: 18px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+aside p, section p {
+    line-height: 1.45;
+    font-size: 15px;
+    color: #cccccc;
+}
+
+/* Pie de página */
+footer {
+    background-color: #020c1a; /* Storm Harbor */
+    padding: 35px 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Responsive: cuando el ancho sea menor de 700px */
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+    }
+}
