@@ -1,41 +1,44 @@
+
 function ejercicio2() {
-    //Variable de guardado
-    let N;
-    
-    //Variable de limite de pedida
-    let numeroNotas = 0;
 
-    //Variables de comprobacion de cantidad de notas
-    let numSuspensos = 0;
-    let numAprobados = 0;
-    let numNotables = 0;
-    let numSobresalientes = 0;
+    // VARIABLE DE CONTROL DE CANTIDAD
+    let numPedidos = 0;
+    let suspensos = 0;
+    let aprobados = 0;
+    let notables = 0;
+    let sobresalientes = 0;
 
-    //Bucle 
+    // VARIABLE DE PEDIDA
+    let pedNum;
     do {
-        let pedirNotas = prompt("Dame un nota");
-        numeroNotas++;
-        N = pedirNotas;
-        
-        //Condicion
-        if(N < 5){
-            numSuspensos++;
+        pedNum = parseInt(prompt("Dame 10 notas enteras"));
+
+        // CONDICIONES 
+        if (pedNum >= 0 && pedNum < 5) {
+            suspensos++;
         }
-        else if ((N >= 5)&&(N <= 6)){
-            numAprobados++;
+        else if (pedNum >= 5 && pedNum <= 6) {
+            aprobados++;
         }
-        else if ((N >= 7)&&(N <= 8)){
-            numNotables++;
+        else if (pedNum >= 7 && pedNum <= 8) {
+            notables++;
         }
-        else if ((N >= 9)&&(N <= 10)){
-            numSobresalientes++;
+        else if (pedNum >= 9 && pedNum <= 10) {
+            sobresalientes++;
+        }
+        else{
+            console.log("Un alumno no puedo sacar menos de un 0 ni mas de un 10 PAYASO");
         }
 
-    }while(numeroNotas < 10);
+        numPedidos++;
 
-    //Sacada por pantalla
-    alert (`El numero de suspensos es: ${numSuspensos}` + "\n"
-    + `El numero de Aprobados es: ${numAprobados}` + "\n"
-    + `El numero de Notables es: ${numNotables}` + "\n"
-    + `El numero de Sobresalientes es: ${numSobresalientes}`);
+    } while (numPedidos < 10);
+
+    console.log("Las notas que has metido se han categorizado así: " + "\n"
+        + "Hay " + suspensos + " suspensos" + "\n"
+        + "Hay " + aprobados + " aprobados" + "\n"
+        + "Hay " + notables + " notables" + "\n"
+        + "Hay " + sobresalientes + " sobresalientes" + "\n"
+    );
+
 }

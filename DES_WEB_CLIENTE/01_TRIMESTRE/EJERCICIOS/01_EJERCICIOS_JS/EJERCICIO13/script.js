@@ -14,7 +14,7 @@ function ejercicio13() {
         menor = num1;
     }
 
-
+    
     let array = [];
     for (let i = menor; i <= mayor; i++) {
         array.push(i);

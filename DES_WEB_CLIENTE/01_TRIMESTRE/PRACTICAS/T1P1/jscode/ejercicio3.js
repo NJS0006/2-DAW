@@ -1,29 +1,38 @@
+
 function ejercicio3() {
 
-    //variable de guardado
-    let N;
+    // APARTADO A
 
-    //Variable numero de cajones
-    let longArray = 0;
+    // VARIABLE DE PEDIDA
+    let numPedida;
 
-    //Creacion del Array
+    // CREACION DEL ARRAY
     let array = [];
-
-    //Bucle de pedida
+    // BUCLE PEDIDA
     do {
-        let numPedida = prompt("Dame numeros");
-        N = numPedida;
+        numPedida = parseInt(prompt("Voy a seguir piendote numeros hasta que me des uno NEGATIVO"));
 
-        if (N > 0){
-            longArray++; 
+        if (numPedida > 0) {
+            array.push(numPedida);
         }
-        
-        for (let i = 0; i < longArray; i++) {
-            array[i] = N;
-        }
-    } while(N > 0);
 
-    alert (`Los numeros del array son: ` + array + " ");
+    } while (numPedida >= 0);
 
-    alert (array.length);
+    // APARTADO B
+    // SACADA POR PANTALLA
+    let salida = "";
+    for (let i = 0; i < array.length; i++) {
+        salida += array[i] + " ";
+    }
+
+    console.log(salida);
+
+    // APARTADO C
+    let suma = 0;
+    for (let i = 0; i < array.length; i++) {
+        suma += array[i];
+    }
+
+    console.log(suma);
+    
 }
