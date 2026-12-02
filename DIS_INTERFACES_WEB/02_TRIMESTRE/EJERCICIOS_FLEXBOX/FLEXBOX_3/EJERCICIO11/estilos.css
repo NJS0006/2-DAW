@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    border: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.div-principal {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    background-color: #002a32;
+}
+
+.lista {
+    list-style: none;
+    text-align: center;
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.lista li{
+    margin: 0 40px 20px 0;
+    border-bottom: 1px solid grey;
+}
+
+.div-secundario{
+    background-color: aqua;
+    width: 100vw;
+    padding: 20px;
+    margin-left: 5px;
+}
