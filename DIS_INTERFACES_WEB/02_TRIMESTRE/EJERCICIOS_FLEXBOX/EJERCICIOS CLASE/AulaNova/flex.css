@@ -1,0 +1,77 @@
+/* Completa aquí las propiedades Flexbox. No modifiques index.html ni estilos.css. */
+
+/* CABECERA */
+.cabecera{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+}
+
+/* MAIN / INICIO */
+.presentacion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.presentacion-ilustracion{
+    flex-shrink: 0;
+}
+
+/* ------------ */
+
+/* TITULO-SECCION (L42) */
+.titulo-seccion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LISTA CURSOS (L49) */
+.lista-cursos{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.curso{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.curso p{
+    flex: 1;
+}
+
+/* ------------ */
+
+/* APRENDER HACIENDO (L83) */
+.lista-ventajas{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.ventaja{
+    flex: 1;
+    display: flex;
+}
+
+/* ------------ */
+
+/* FOOTER (L111) */
+
+.pie-pagina{
+    display: flex;
+    justify-content: space-between;
+}
+
+.enlaces-pie{
+    display: flex;
+    flex-direction: row;
+}

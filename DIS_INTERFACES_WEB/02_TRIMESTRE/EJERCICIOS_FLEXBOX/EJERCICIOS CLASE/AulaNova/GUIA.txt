@@ -1,0 +1,46 @@
+PRÁCTICA GUIADA · AULANOVA · FLEXBOX
+
+OBJETIVO: Reproducir la referencia visual usando únicamente las propiedades:
+display:flex; flex-direction; flex-wrap; justify-content; align-items;
+align-content; flex-grow; flex-shrink; order; align-self.
+
+NORMAS:
+- No modificar index.html ni estilos.css.
+- Escribir las reglas necesarias exclusivamente en flex.css.
+- No utilizar Grid, position, float, gap nuevo, flex-basis ni la abreviatura flex.
+- Abrir index.html y comparar con Referencias/AulaNova_escritorio.png.
+
+PASO 1 · CABECERA
+- Coloca la marca a la izquierda y el menú a la derecha, en una misma fila.
+- Centra verticalmente ambos bloques.
+- Distribuye los cuatro enlaces del menú horizontalmente.
+
+PASO 2 · PRESENTACIÓN
+- Sitúa el texto y la ilustración uno al lado del otro.
+- Separa los dos bloques y céntralos verticalmente.
+- Evita que la ilustración se encoja cuando falte espacio.
+
+PASO 3 · TÍTULOS DE SECCIÓN
+- En el encabezado de cursos, deja el título a la izquierda y el contador a la derecha.
+- Ambos deben quedar centrados verticalmente.
+
+PASO 4 · TARJETAS DE CURSOS
+- Coloca las tres tarjetas en una fila con el espacio que ya está definido.
+- Permite que salten a otra línea si no caben.
+- Haz que crezcan para ocupar el espacio libre de la fila.
+- Dentro de cada tarjeta, organiza el contenido verticalmente y sitúa la zona de duración/enlace en la parte inferior.
+- En esa zona, separa la duración y el enlace a extremos opuestos.
+
+PASO 5 · VENTAJAS
+- Distribuye las tres ventajas en una fila, permitiendo saltos de línea.
+- Haz que ocupen el espacio disponible.
+- En cada ventaja, sitúa el número a la izquierda y el texto a su lado, alineados arriba.
+
+PASO 6 · PIE DE PÁGINA
+- Coloca el texto legal a la izquierda y los enlaces a la derecha.
+- Los enlaces deben estar en horizontal.
+
+COMPROBACIÓN FINAL
+- Compara con la captura de escritorio (ventana de 1200 px).
+- Reduce algo la ventana y comprueba que las tarjetas pueden pasar a otra fila.
+- No se exige una versión móvil específica ni media queries.

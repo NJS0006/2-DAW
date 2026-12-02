@@ -1,0 +1,217 @@
+/* ESTILOS VISUALES: NO MODIFICAR EN LA PRÁCTICA */
+*{
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    margin:0;
+    background:#0B1215;
+    color:#E6ECF2;
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.5;
+}
+a{
+    text-decoration:none;
+    color:inherit;
+}
+h1,h2,h3,p{
+    margin-top:0;
+}
+.cabecera{
+    max-width:1200px;
+    margin:0 auto;
+    padding:24px 28px;
+    background:#0F171F;
+    border-bottom:1px solid #161616;
+}
+.marca{
+    font-size:28px;
+    font-weight:800;
+    letter-spacing:-1px;
+}
+.marca span{
+    color:#8FA8C8;
+}
+.menu{
+    gap:28px;
+}
+.menu a{
+    font-size:14px;
+    font-weight:700;
+    color:#B8C4D4;
+}
+main{
+    max-width:1200px;
+    margin:0 auto;
+}
+.presentacion{
+    background:#011122;
+    padding:64px 54px;
+    min-height:360px;
+    gap:42px;
+}
+.presentacion-texto{
+    width:540px;
+}
+.presentacion h1{
+    font-size:43px;
+    line-height:1.12;
+    margin-bottom:18px;
+    max-width:520px;
+}
+.presentacion-texto>p:not(.etiqueta){
+    color:#A5B3C4;
+    max-width:500px;
+}
+.etiqueta{
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2px;
+    color:#9BB4D4;
+    margin-bottom:12px;
+}
+.boton{
+    display:inline-block;
+    background:#161616;
+    color:#F2F6FA;
+    border:1px solid #2A384B;
+    border-radius:8px;
+    padding:12px 22px;
+    margin-top:12px;
+    font-weight:bold;
+}
+.presentacion-ilustracion{
+    width:390px;
+    min-height:215px;
+    padding:24px;
+    background:#0F171F;
+    border-radius:22px;
+}
+.pantalla{
+    background:#020C1A;
+    border-radius:12px;
+    padding:20px;
+    min-height:180px;
+    box-shadow:0 12px 25px #0B0B0B;
+}
+.puntos{
+    font-size:12px;
+    letter-spacing:4px;
+    color:#8FA8C8;
+    margin-bottom:16px;
+}
+.codigo{
+    font-family:monospace;
+    font-size:17px;
+    line-height:1.7;
+    color:#D8E4F2;
+}
+.seccion{
+    padding:48px 54px;
+}
+.titulo-seccion{
+    margin-bottom:24px;
+}
+.titulo-seccion h2{
+    font-size:29px;
+    margin-bottom:0;
+}
+.contador{
+    background:#161616;
+    color:#C7D3E3;
+    border-radius:30px;
+    padding:9px 15px;
+    font-size:12px;
+    font-weight:bold;
+}
+.lista-cursos{
+    gap:20px;
+}
+.curso{
+    width:240px;
+    min-height:260px;
+    background:#0F171F;
+    border:1px solid #161616;
+    border-radius:14px;
+    padding:24px;
+    box-shadow:0 6px 18px #0B0B0B;
+}
+.curso h3{
+    font-size:19px;
+    margin:16px 0 8px;
+}
+.curso p{
+    font-size:14px;
+    color:#9AA8BA;
+}
+.icono-curso{
+    width:56px;
+    height:56px;
+    border-radius:12px;
+    text-align:center;
+    line-height:56px;
+    font-size:21px;
+    font-weight:bold;
+}
+.azul{
+    background:#011122;
+    color:#9BB8DC;
+}
+.violeta{
+    background:#020C1A;
+    color:#B4A5D8;
+}
+.verde{
+    background:#0B1215;
+    color:#8FC4AE;
+}
+.pie-curso{
+    padding-top:18px;
+    border-top:1px solid #161616;
+    font-size:12px;
+    color:#8C99AB;
+    gap:8px;
+}
+.pie-curso a{
+    color:#C5D3E6;
+    font-weight:bold;
+}
+.ventajas{
+    background:#020C1A;
+}
+.lista-ventajas{
+    gap:18px;
+}
+.ventaja{
+    width:250px;
+    padding:22px;
+    background:#0F171F;
+    border-radius:12px;
+    gap:14px;
+}
+.ventaja strong{
+    font-size:22px;
+    color:#A5BCD8;
+}
+.ventaja h3{
+    font-size:16px;
+    margin:0 0 6px;
+}
+.ventaja p{
+    font-size:13px;
+    color:#9AA8BA;
+    margin:0;
+}
+.pie-pagina{
+    max-width:1200px;
+    margin:0 auto;
+    background:#0B0B0B;
+    color:#C7D3E3;
+    padding:25px 54px;
+    font-size:13px;
+}
+.enlaces-pie{
+    gap:25px;
+}
