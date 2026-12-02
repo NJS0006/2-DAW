@@ -1,74 +1,75 @@
 
 function ejercicio4() {
-    // APARTADO A (CREACION)
+
+    // APARTADO A
     // CREACION DE LA MATRIZ
-    let matriz = [[], [], []];
+    let matriz = [[], [], []]; // MATRIZ DE 3X3
 
-    // LLENAR LA MATRIZ
+    // BUCLES DE INTRODUCCION DE NUMEROS
     for (let i = 0; i < 3; i++) {
         for (let j = 0; j < 3; j++) {
-            let numAle = Math.floor(Math.random() * (20 - 2 + 1)) + 2;
-            matriz[i][j] = numAle;
+            let numAleatorio = Math.floor(Math.random() * (20 - 2 + 1)) + 2;
+            matriz[i][j] = numAleatorio;
         }
     }
 
-    // --------------- //
+    // console.log(matriz);
 
-    // APARTADO B (SACADA CON 0)
-    let salidaMatriz = "";
-    for (let i = 0; i < 3; i++) {
-        salidaMatriz += "\n";
-        for (let j = 0; j < 3; j++) {
+    // SACAR POR PANTALLA (APARTADO B)
+    let sacadaMatriz = ""
+    for (let i = 0; i < matriz.length; i++) {
+        sacadaMatriz += "\n";
+        for (let j = 0; j < matriz.length; j++) {
 
+            // sacadaMatriz += matriz[i][j] + " ";
+
+            // APARTADO B.2
             if (matriz[i][j] < 10) {
-                salidaMatriz += "0" + matriz[i][j] + " ";
-            } else {
-                salidaMatriz += matriz[i][j] + " ";
+                sacadaMatriz += "0" + matriz[i][j] + " ";
             }
-
+            else {
+                sacadaMatriz += matriz[i][j] + " ";
+            }
         }
     }
 
-    console.log("La matriz completa es: " + salidaMatriz);
+    console.log("Original: " + sacadaMatriz);
 
-    // --------------- //
 
-    // APARTADO C (SUMA)
-    let sumaMatriz = 0;
-    for (let i = 0; i < 3; i++) {
-        for (let j = 0; j < 3; j++) {
-            sumaMatriz += matriz[i][j];
+    // SUMA TOTAL (APARTADO C)
+    let sumaTotalMatriz = 0;
+    for (let i = 0; i < matriz.length; i++) {
+        for (let j = 0; j < matriz.length; j++) {
+            sumaTotalMatriz += matriz[i][j];
         }
     }
 
-    console.log("La suma total de la matriz es: " + sumaMatriz);
+    console.log(sumaTotalMatriz);
 
-    // --------------- //
 
-    // APARTADO D (COPIA)
-    // ARRAY COPIA
+    // CREACION DE COPIA (APARTADO D)
     let copia = [[], [], []];
+    let sacadaMatrizCopia = "";
+    for (let i = 0; i < matriz.length; i++) {
+        sacadaMatrizCopia += "\n";
+        for (let j = 0; j < matriz.length; j++) {
+            copia[i][j] = matriz[i][j];
 
-    // VARIABLE DE SACADO
-    let sacadoMatrizCopia = "";
-
-    // BUCLE DE COPIADO
-    for (let i = 0; i < 3; i++) {
-        sacadoMatrizCopia += "\n";
-        for (let j = 0; j < 3; j++) {
-            copia = matriz;
+            // APARTADO D.2
+            // APARTADO B.2
             if (copia[i][j] > 10) {
                 copia[i][j] = 9;
             }
-
             if (copia[i][j] < 10) {
-                sacadoMatrizCopia += "0" + copia[i][j] + " ";
-            } else {
-                sacadoMatrizCopia += copia[i][j] + " ";
+                sacadaMatrizCopia += "0" + copia[i][j] + " ";
+            }
+            else {
+                sacadaMatrizCopia += copia[i][j] + " ";
             }
         }
     }
 
-    console.log("Esta es la matriz sacada, pero sustituyendo los MAYORES de 10 por 9:" + sacadoMatrizCopia);
+    console.log("Copia: " + sacadaMatrizCopia);
+
 
 }
