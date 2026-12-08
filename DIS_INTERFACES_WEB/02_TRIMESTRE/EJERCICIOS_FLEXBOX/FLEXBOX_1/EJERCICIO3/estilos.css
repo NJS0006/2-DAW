@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.div-grande{
+    width: 100vw;
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.div-pequeños{
+    width: 33.33%;
+}
+
+.div-pequeños:first-child{background-color: aqua;}
+.div-pequeños:nth-child(2){background-color: aquamarine;}
+.div-pequeños:nth-child(3){background-color: burlywood;}
+.div-pequeños:nth-child(4){background-color: cornflowerblue;}
+.div-pequeños:nth-child(5){background-color: aquamarine;}
+.div-pequeños:nth-child(6){background-color: aquamarine;}
+.div-pequeños:nth-child(7){background-color: burlywood;}
+.div-pequeños:nth-child(8){background-color: cornflowerblue;}
+.div-pequeños:nth-child(9){background-color: aquamarine;}
+.div-pequeños:nth-child(10){background-color: rgb(14, 45, 102);}

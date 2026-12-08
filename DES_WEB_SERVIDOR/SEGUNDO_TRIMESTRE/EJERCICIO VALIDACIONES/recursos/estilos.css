@@ -1,0 +1,158 @@
+/* CSS HECHO CON IA PARA NO DEJARLO TAL CUAL :) */
+
+:root {
+    --midnight-abyss: #0B1215;
+    --shadow-dept: #0F171F;
+    --deep-sky: #011122;
+    --storm-harbor: #020C1A;
+    --void-eclipse: #0B0B0B;
+    --obsidian-grey: #161616;
+
+    --text-main: #E6ECEF;
+    --text-muted: #8E9CA6;
+    --border-subtle: rgba(230, 236, 239, 0.12);
+    --border-focus: rgba(230, 236, 239, 0.38);
+    --error-color: #E06C75;
+    --error-bg: rgba(224, 108, 117, 0.08);
+    --success-color: #7CC4A0;
+    --success-bg: rgba(124, 196, 160, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 3rem 1.25rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--void-eclipse);
+    color: var(--text-main);
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+form {
+    width: 100%;
+    max-width: 480px;
+    background-color: var(--midnight-abyss);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 1.75rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-top: 1rem;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.02em;
+}
+
+form>label:first-of-type {
+    margin-top: 0;
+}
+
+/* Incluye text, email, password y cualquier otro input de texto */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: var(--text-main);
+    background-color: var(--shadow-dept);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    background-color: var(--deep-sky);
+    border-color: var(--border-focus);
+}
+
+input[type="submit"] {
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 0.7rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-main);
+    background-color: var(--obsidian-grey);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--storm-harbor);
+    border-color: rgba(230, 236, 239, 0.32);
+}
+
+input[type="submit"]:active {
+    background-color: var(--void-eclipse);
+}
+
+/* Mensajes inline (span.error / span.bien) */
+span.error {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.82rem;
+    color: var(--error-color);
+}
+
+span.bien {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.82rem;
+    color: var(--success-color);
+}
+
+/* Lista de errores del Ejercicio 4 (ul.error) */
+ul.error {
+    width: 100%;
+    max-width: 480px;
+    margin: 0;
+    padding: 1rem 1.25rem;
+    list-style-position: inside;
+    font-size: 0.85rem;
+    color: var(--error-color);
+    background-color: var(--error-bg);
+    border: 1px solid rgba(224, 108, 117, 0.3);
+    border-radius: 8px;
+}
+
+ul.error li {
+    margin-bottom: 0.35rem;
+}
+
+ul.error li:last-child {
+    margin-bottom: 0;
+}
+
+/* Mensaje de éxito en bloque del Ejercicio 4 (p.bien) */
+p.bien {
+    width: 100%;
+    max-width: 480px;
+    margin: 0;
+    padding: 0.9rem 1.15rem;
+    font-size: 0.88rem;
+    color: var(--success-color);
+    background-color: var(--success-bg);
+    border: 1px solid rgba(124, 196, 160, 0.3);
+    border-radius: 8px;
+}

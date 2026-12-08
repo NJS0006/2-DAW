@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+p {
+    text-align: center;
+    background-color: darkgreen;
+}
+
+.div-grande {
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.div-pequeño {
+    width: 15%;
+}
+
+.div-pequeño:first-child {
+    background-color: red;
+}
+
+.div-pequeño:nth-child(2) {
+    background-color: green;
+}
+
+.div-pequeño:nth-child(3) {
+    background-color: red;
+}
+
+.div-pequeño:nth-child(4) {
+    background-color: green;
+}
+
+.div-pequeño:nth-child(5) {
+    background-color: red;
+    width: 25%;
+}
+
+.div-pequeño:nth-child(6) {
+    background-color: green;
+}
