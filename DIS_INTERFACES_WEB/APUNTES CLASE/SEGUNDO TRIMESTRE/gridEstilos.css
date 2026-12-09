@@ -1,0 +1,29 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* .grid-container{
+    display: inline-grid;
+} */
+
+.grid-container2{
+    background-color: bisque;
+    display: grid;
+    height: 500px;
+
+    grid-template-columns: auto 40px auto;
+    grid-template-rows: auto 100px auto;
+    justify-content: center;
+}
+
+.grid-container2 div{
+    background-color: lightgreen;
+    border: 1px solid black;
+    padding: 15px;
+}
+
