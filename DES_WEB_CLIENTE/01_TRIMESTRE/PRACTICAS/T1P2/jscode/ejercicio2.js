@@ -1,26 +1,33 @@
-// CAPTURAMOS LOS OBJETOS
-let div = document.getElementById("contenedor");
+// Ajusta estos selectores si en tu HTML los botones o el div tienen IDs concretos
+const botones = document.querySelectorAll("button");
+const btnAnadir = botones[0];
+const btnLimpiar = botones[1];
+const contenedor = document.getElementById("contenedor");
 
-// ARRAY DE FOTOS
-let fotos = ["img/aurora.jpg", "img/gadget.jpg", "img/gideon.jpg", "img/muriel.jpg", "img/steel.jpg", "img/terra.jpg"];
+    btnAnadir.addEventListener("click", function () {
+        // 1. Habilitar el botón Limpiar
+        btnLimpiar.disabled = false;
 
+        // 2. Pedir el nombre de la imagen; si queda vacío, usar terra.jpg
+        let nombreImagen = prompt("Introduce el nombre de la imagen (con extensión):");
+        if (nombreImagen === null || nombreImagen.trim() === "") {
+            nombreImagen = "terra.jpg";
+        } else {
+            nombreImagen = nombreImagen.trim();
+        }
 
-// CAPTURA BOTONES
-let botones = document.getElementsByTagName("input");
+        // 3. Crear <img>, asignar ruta en img/, añadir clase 'foto' y anexar al contenedor
+        const img = document.createElement("img");
+        img.src = "img/" + nombreImagen;
+        img.alt = nombreImagen;
+        img.classList.add("foto");
 
-let btnAñadir = botones[0];
-let btnLimpiar = botones[1];
+        contenedor.appendChild(img);
+    });
 
-// FUNCIONES
-btnAñadir.addEventListener("click", function(){
-    
-    let pedida = prompt("Dime que imagen quieres");
-
-    let imagen = document.createElement("img");
-    imagen = pedida;
-    console.log(imagen);
-
-    div.classList.add("foto");
-    foto.src = fotos[imagen];
-    
-})
+    btnLimpiar.addEventListener("click", function () {
+        // Vaciar el contenedor sin eliminar el propio div y sin usar innerHTML
+        while (contenedor.firstChild) {
+            contenedor.removeChild(contenedor.firstChild);
+        }
+    });
