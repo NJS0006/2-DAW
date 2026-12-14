@@ -4,12 +4,12 @@
     ini_set("display_errors", 1);
     require "../sesion/conexion.php";
 
-    var_dump($_conexion);
+    // var_dump($_conexion);
 
     // COMO HACER CONSULTAS CON UNA BASE DE DATOS ("igual que en MYSQL")
     $consulta = "SELECT * FROM videojuegos ORDER BY titulo ASC";
-    // HACER LA CONSULTA CON [query($variableConsulta)]
-    $res = $_conexion->query($consulta); // EN ESTE CASO "$_conexion" NO SIRVE PARA GUARDAR DATOS, SIRVE PARA HACER LA CONSULTA, POR ESO HAY QUE GUARDAR ESA CONSULTA EN ALGUN SITIO.
+    $res = $_conexion->query($consulta); // HACER LA CONSULTA CON [query($variableConsulta)]
+    // EN ESTE CASO "$_conexion" NO SIRVE PARA GUARDAR DATOS, SIRVE PARA HACER LA CONSULTA, POR ESO HAY QUE GUARDAR ESA CONSULTA EN ALGUN SITIO ($res)
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -19,7 +19,7 @@
     <title>LISTA VIDEOJUEGOS</title>
 </head>
 <body>
-    <table>
+    <table width="100%" border= "2">
         <thead>
             <tr>
                 <th>Titulo</th>
@@ -33,7 +33,7 @@
         </thead>
         <tbody>
             <?php
-                while($fila = $res->fetch_assoc()){
+                while($fila = $res->fetch_assoc()){ // fetch_assoc recoge la siguiente fila de un resultado de consulta MySQLi y la devuelve como un array ASOCIATIVO, donde todas las claves son los nombres de las columnas, y los valores son los datos de esa fila 
             ?>
             <tr>
                 <td><?= $fila["titulo"] ?></td>
