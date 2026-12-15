@@ -24,7 +24,7 @@ Sirve principalmente para **validar formatos numericos de longitud fija** antes 
 ####
 ---
 
-### 
+### META-CARACTERES BASICOS
 ![alt text](img\image.png)
 
 
