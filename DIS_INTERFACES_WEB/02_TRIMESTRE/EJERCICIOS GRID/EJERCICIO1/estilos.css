@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: 20px;
+}
+
+.div-grande {
+    width: 600px;
+    height: 350px;
+    background-color: lemonchiffon;
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    /* 100px 100px */
+    grid-template-rows: 70px 70px;
+}
+
+.div-pequeño {
+    text-align: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin: 5px;
+    height: 60px;
+}
+
+.div-pequeño:first-child {
+    background-color: lightcoral;
+}
+
+.div-pequeño:nth-child(2) {
+    background-color: lightgreen;
+}
+
+.div-pequeño:nth-child(3) {
+    background-color: lightcoral;
+}
+
+.div-pequeño:nth-child(4) {
+    background-color: lightgreen;
+}
+
+.div-pequeño:nth-child(5) {
+    background-color: lightcoral;
+}
+
+.div-pequeño:nth-child(6) {
+    background-color: lightgreen;
+}

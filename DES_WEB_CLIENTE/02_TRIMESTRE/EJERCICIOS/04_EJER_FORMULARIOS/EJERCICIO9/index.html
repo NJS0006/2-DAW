@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 9 - Escenario de Colores</title>
+    <script src="script.js"></script>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        #escenario {
+            width: 100%;
+            height: 200px;
+            background-color: #2b2d42;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .controles {
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="escenario">Iluminación del escenario</div>
+
+    <div class="controles">
+        <h3>a) Elige color con botones radio (géneros/ambientes):</h3>
+        <label><input type="radio" name="colorRadio" value="#e63946"> Rock Rojo</label>
+        <label><input type="radio" name="colorRadio" value="#1d3557"> Jazz Azul</label>
+        <label><input type="radio" name="colorRadio" value="#2a9d8f"> Reggae Verde</label>
+        <label><input type="radio" name="colorRadio" value="#f4a261"> Funk Ámbar</label>
+
+        <h3>b) Elige color desde la lista desplegable:</h3>
+        <select id="selectColor">
+            <option value="">-- Selecciona un color --</option>
+            <option value="#6a4c93">Synthwave Morado</option>
+            <option value="#ff595e">Pop Coral</option>
+            <option value="#1982c4">Ambient Cian</option>
+        </select>
+    </div>
+</body>
+
+</html>

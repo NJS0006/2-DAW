@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 12 - Validación completa</title>
+    <script src="ejercicio12.js" defer></script>
+</head>
+<body>
+    <h2>Formulario de Registro</h2>
+    <form id="registroForm" action="exito.html" method="GET">
+        <label for="dni">DNI (8 números y 1 letra):</label><br>
+        <input type="text" id="dni" name="dni"><br><br>
+
+        <label for="nombre">Nombre (1 o 2 nombres):</label><br>
+        <input type="text" id="nombre" name="nombre"><br><br>
+
+        <label for="apellidos">Apellidos (1 o 2 apellidos):</label><br>
+        <input type="text" id="apellidos" name="apellidos"><br><br>
+
+        <label for="fecha">Fecha de nacimiento (dd/mm/yyyy):</label><br>
+        <input type="text" id="fecha" name="fecha"><br><br>
+
+        <label for="web">Web personal (https://www.algo.tresletras):</label><br>
+        <input type="text" id="web" name="web"><br><br>
+
+        <label for="password">Contraseña (entre 8 y 12 caracteres):</label><br>
+        <input type="password" id="password" name="password"><br><br>
+
+        <button type="reset">Resetear</button>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

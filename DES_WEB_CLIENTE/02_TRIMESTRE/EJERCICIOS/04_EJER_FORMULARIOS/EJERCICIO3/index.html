@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EJERCICIO 3 | 04 EJERCICIOS FORMULARIOS</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <form id="formAficiones">
+        <p>Selecciona tus estilos o aficiones:</p>
+
+        <label>
+            <input type="checkbox" name="aficiones" value="Rock"> Rock
+        </label>
+<br>
+        <label>
+            <input type="checkbox" name="aficiones" value="Jazz"> Jazz
+        </label>
+<br>
+        <label>
+            <input type="checkbox" name="aficiones" value="Blues"> Blues
+        </label>
+<br>
+        <label>
+            <input type="checkbox" name="aficiones" value="Country"> Country
+        </label>
+<br><br>
+        <button type="button" id="btnMostrar">Mostrar seleccionados</button>
+<br><br>
+        <label for="resultado">Opciones marcadas:</label><br>
+        <textarea id="resultado" rows="5" cols="35" readonly></textarea>
+    </form>
+</body>
+
+</html>

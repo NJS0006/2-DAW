@@ -66,19 +66,6 @@ preg_match($pattern, $subject, &$matches = null): int|false
 
 ![alt text](img\image-7.png)
 
-| Parámetro | Descripción |
-| :--- | :--- |
-| `$pattern` | El patrón (expresión regular) que buscamos |
-| `$subject` | La cadena donde se busca |
-| `$matches` | Opcional: array con las coincidencias (no lo usaremos) |
-
-### Devuelve
-
-| Valor | Significado |
-| :--- | :--- |
-| `1` | Si encuentra el patrón |
-| `0` | Si NO lo encuentra |
-| `false` | Si hay un error |
 #### 
 
 **Ejemplo:**
@@ -98,7 +85,6 @@ if (preg_match($genero, $cancion)) {
 }
 ```
 
-> **Nota:** Se detiene en la **primera** coincidencia.
 
 ###
 ---
@@ -111,19 +97,3 @@ preg_replace($pattern, $subject, $subject): string
 ```
 
 ![alt text](img\image-8.png)
-
-### Parámetros
-
-| Parámetro | Descripción |
-| :--- | :--- |
-| `$pattern` | El patrón que buscamos |
-| `$replacement` | El texto que pondremos en su lugar | 
-|`$subject` | La cadena donde se hace el reemplazo |
-
-### Devuelve
-
-- **`string`:** la cadena ya modificada.
-
-**Ejemplo:** `preg_replace("/a/", "o", "casa")` devuelve `"coso"`.
-
-> **Nota:** Reemplaza **TODAS** las coincidencias, no solo la primera.

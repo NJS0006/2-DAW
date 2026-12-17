@@ -1,0 +1,192 @@
+/* Variables para mantener una paleta coherente y fácil de ajustar */
+:root {
+    --bg-page: #f4f6f9;
+    --bg-card: #ffffff;
+    --bg-readonly: #eef1f5;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --border: #cbd5e1;
+    --border-focus: #2563eb;
+    --danger: #dc2626;
+    --radius: 8px;
+    --shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+/* Reset básico */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 2rem 1rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+}
+
+/* Contenedor principal de formularios o prácticas */
+form,
+.contenedor {
+    max-width: 640px;
+    margin: 0 auto 2rem;
+    padding: 1.75rem;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* Etiquetas y grupos de campos */
+label {
+    display: inline-block;
+    margin-bottom: 0.35rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.campo {
+    margin-bottom: 1.1rem;
+}
+
+/* Campos de texto, contraseña, select y textarea */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    background-color: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--border-focus);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Campos de solo lectura (ejercicios 1 y 2) */
+input[readonly],
+textarea[readonly] {
+    background-color: var(--bg-readonly);
+    color: var(--text-muted);
+    cursor: default;
+}
+
+/* Checkbox y radio buttons (ejercicios 3, 7 y 9) */
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    margin-right: 0.45rem;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+/* Botones */
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem 1.15rem;
+    margin-right: 0.5rem;
+    margin-top: 0.25rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background-color: var(--primary-hover);
+}
+
+button:active,
+input[type="button"]:active,
+input[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+/* Botón de reset / secundario */
+input[type="reset"],
+.btn-secundario {
+    color: var(--text-main);
+    background-color: #e2e8f0;
+}
+
+input[type="reset"]:hover,
+.btn-secundario:hover {
+    background-color: #cbd5e1;
+}
+
+/* Estado deshabilitado (ejercicio 5) */
+button:disabled,
+input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Divs creados dinámicamente al publicar (ejercicio 8) */
+.publicacion {
+    max-width: 640px;
+    margin: 0 auto 1rem;
+    padding: 1rem 1.25rem;
+    background-color: var(--bg-card);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    word-wrap: break-word;
+}
+
+/* Franja de color a ancho completo (ejercicio 9) */
+.panel-color {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 1.5rem;
+    background-color: #3b82f6;
+    border-radius: var(--radius);
+    transition: background-color 0.25s ease;
+}
+
+/* Clase auxiliar para marcar errores si decides usarla en JS */
+.error {
+    border-color: var(--danger) !important;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15) !important;
+}
